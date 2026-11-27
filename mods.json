@@ -1,0 +1,17 @@
+{
+  "pack_name": "RTN Project",
+  "pack_version": "1.0.0",
+  "minecraft_version": "26.3",
+  "neoforge_version": "26.3.0.101",
+  "changelog": "Первая стабильная сборка RTN: Step Into The Darkness",
+  "updated_at": "2026-11-27T20:16:07.261510+00:00",
+  "source": "RuskElly/site@rtn-v1.0.0",
+  "files": [
+    {
+      "path": "pack/rtn-v1.0.0.zip",
+      "url": "https://github.com/RuskElly/site/releases/download/rtn-v1.0.0/rtn-v1.0.0.zip",
+      "sha256": "c1686e7ed0a31527e26763f0963d21627157e2a7d811787df1dd5cfe4bd4e42f",
+      "size": 51891139
+    }
+  ]
+}

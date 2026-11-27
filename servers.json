@@ -1,0 +1,9 @@
+{
+  "servers": [
+    {
+      "name": "RTN — Основной",
+      "address": "mc.rtn.garden",
+      "default": true
+    }
+  ]
+}
